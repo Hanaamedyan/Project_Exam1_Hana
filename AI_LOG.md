@@ -3,7 +3,7 @@
 This log documents all AI assistance I received during Exam Project 1, as required by the assignment's AI policy. I have grouped it by categories, so it is clear and easy to understand.
 
 **Tool:** Claude (Anthropic)
-**Period:** Late October to 1st of December 2026
+**Period:** Late October to 3rd of December 2026
 
 ---
 
@@ -63,7 +63,7 @@ This log documents all AI assistance I received during Exam Project 1, as requir
 ## 2. Explaining JavaScript and CSS concepts
 
 | Concept                       | What I asked                                                                                                                | How I used it                                          |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | --- |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
 | ES modules                    | Why `import` needs `type="module"` and the `.js` ending, and why the site must run on Live server and not as a file         | All JS files                                           |
 | Promises and `async/await`    | What a promise is and why `fetch` returns one, and how `await` waits for it                                                 | Every API call                                         |
 | `try/catch` and custom errors | How to catch errors from the API and show a message instead of crashing                                                     | The API client and every page that fetches             |
@@ -72,15 +72,15 @@ This log documents all AI assistance I received during Exam Project 1, as requir
 | Scope and `let` vs `const`    | Why my button never reset when a variable was not declared                                                                  | Add to cart button                                     |
 | Events vs `CustomEvent`       | How one part of the website can tell another part that something did change, even without them knowing each other           | The `cart:updated` event that updates the header count |
 | Event delegation              | Listening on one parent element instead of every single button by using `data-` attributes                                  | Cart quantity and remove buttons                       |
-| The remainder operator `%`    | How it makes a carousel loop from the last slide to back to the first                                                       | Carousel                                               |
+| The remainder operator `%`    | How it makes a carousel loop from the last slide back to the first                                                          | Carousel                                               |
 | `URLSearchParams`             | How to read `?id=` from the URL                                                                                             | Product Page                                           |
 | Web Share API                 | `navigator.share`, and why it only works on some devices and why `AbortError` happens when you cancel                       | Share button                                           |
 | `setTimeout`                  | Delaying an action e.g. resetting a button or removing a toast                                                              | Add to cart, toasts, simulated checkout                |
-| DOM methods                   | `createElement`, `textContent` vs `innerHTML` (and why `textContent` is safer), `replaceChildren`                           | Rendering content                                      |     |
+| DOM methods                   | `createElement`, `textContent` vs `innerHTML` (and why `textContent` is safer), `replaceChildren`                           | Rendering content                                      |
 | Form validation               | Checking values, regular expressions for email and name, showing errors on blur and on input                                | Register, login and checkout                           |
 | Accessibility attributes      | `aria-live`, `aria-invalid`, `aria-describedby`, `aria-current`, `inert`, visually hidden text                              | Forms, carousel, cart total and nav                    |
 | CSS                           | Custom properties, specificity, `color-mix()`, `appearance: none`, grid vs flex, `line-clamp`, `prefers-reduced-motion`     | All CSS                                                |
-| SEO                           | Meta descriptions, Open Graph tags, and what `robots.txt` are                                                               | All pages                                              |
+| SEO                           | Meta descriptions, Open Graph tags, and what `robots.txt` is                                                                | All pages                                              |
 | Validators                    | What the W3C "Info: trailing slash" note means, and what WAVE's "redundant link" and "possible heading" alerts mean         | Testing                                                |
 
 ## 3. Debugging by describing errors
